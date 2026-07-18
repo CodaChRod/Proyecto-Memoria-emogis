@@ -12,7 +12,7 @@ public class Carta {
 
     private Boolean Cara;
     private String Imagen;
-    private Boolean Pareja;
+    private Boolean Encontrada;
 
     public void setCara(Boolean Cara) {
         this.Cara = Cara;
@@ -22,23 +22,26 @@ public class Carta {
         this.Imagen = Imagen;
     }
 
-    public void setPareja(Boolean Pareja) {
-        this.Pareja = Pareja;
+    public void setEncontrada(Boolean Encontrada) {
+        this.Encontrada = Encontrada;
     }
 
-    public Carta(Boolean Cara, String Imagen, Boolean Pareja) {
+    public Carta(Boolean Cara, String Imagen, Boolean Encontrada) {
         this.Cara = Cara;
         this.Imagen = Imagen;
-        this.Pareja = Pareja;
+        this.Encontrada = Encontrada;
     }
+
+    
+    
 
     public String convertirEstadoCara(Boolean Cara) {
         return Cara ? "visible" : "Oculta";
 
     }
 
-    public String convertirEstadoPareja(Boolean Pareja) {
-        return Pareja ? "Emparejada" : "Sola";
+    public String convertirEstadoPareja(Boolean Encontrada) {
+        return Encontrada ? "Definida" : "Perdida";
 
     }
 
